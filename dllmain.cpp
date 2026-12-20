@@ -490,4 +490,4 @@ HRESULT __stdcall hkEndScene(LPDIRECT3DDEVICE9 pDevice) {
         pDevice->GetCreationParameters(&params);
         g_hWnd = params.hFocusWindow;
 
-        oWndProc = reinterpret_cast<WNDPROC>(SetWindowLo
+        oWndProc = reinterpret_cast<WNDPROC>(SetWindowLongPtrA
